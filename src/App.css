@@ -1,0 +1,19 @@
+.user-list{
+  display: flex;
+  justify-content: space-around;
+  border: 1px solid black;
+  margin: 0;
+  padding: 10px;
+}
+.nav-List{
+  display: flex;
+  width: 400px;
+  justify-content: space-around;
+  list-style: none;
+  font-size: 25px;
+}
+.nav-List li a{
+  text-decoration: none;
+  color: blue;
+  font-weight: bolder;
+}
